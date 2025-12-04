@@ -1,0 +1,30 @@
+Pedro de Assis, MG17845369, 015443020272, Formiga, MG
+Carla Machado, SP156987456, 848242120221, Osasco, SP
+Luís Silva, RS16457956, 732787030300, Santa Maria, RS
+Ana Costa, RJ189456789, 102030405060, Niterói, RJ
+Bruno Sampaio, DF001234567, 807060504030, Brasília, DF
+Rafaela Farias, BA987654321, 112233445566, Salvador, BA
+César Lemos, PA112233445, 667788990011, Belém, PA
+Sofia Oliveira, ES147258369, 234567890123, Vila Velha, ES
+Mariana Cintra, PR400500600, 345678901234, Curitiba, PR
+Gabriel Torres, PE555444333, 987654321098, Recife, PE
+Vitor Alves, GO202020202, 111222333444, Goiânia, GO
+Elisa Pinheiro, SC888777666, 505050505050, Florianópolis, SC
+João Moreira, CE777888999, 616263646566, Fortaleza, CE
+Ademar Faria, AC22334455, 131313131313, Rio Branco, AC
+Beatriz Lima, AL678901234, 141414141414, Maceió, AL
+Cícero Dantas, AP00112233, 151515151515, Macapá, AP
+Diana Flores, PB567890123, 161616161616, João Pessoa, PB
+Everaldo Nunes, RO98765432, 171717171717, Porto Velho, RO
+Fátima Souza, RR45678901, 181818181818, Boa Vista, RR
+Geraldo Mota, SE102030405, 191919191919, Aracaju, SE
+Hilda Leal, PI70717273, 202020202020, Teresina, PI
+Igor Couto, TO605040302, 212121212121, Palmas, TO
+Júlia Gomes, MA33445566, 222222222222, São Luís, MA
+Kleber Santos, BA998877665, 232323232323, Feira de Santana, BA
+Leticia Braga, MG54321098, 242424242424, Belo Horizonte, MG
+Mário Assunção, SP11223344, 252525252525, Campinas, SP
+Natália Rocha, RJ33557799, 262626262626, Campos, RJ
+Osvaldo Lima, RS44668800, 272727272727, Canoas, RS
+Pâmela Guimarães, MT10101010, 282828282828, Cuiabá, MT
+Quitéria Diniz, MS20202020, 292929292929, Campo Grande, MS

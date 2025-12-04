@@ -1,0 +1,20 @@
+José da Silva, 7321, PTB, MG, F
+Maria do Carmo, 7321, PCB, SP, F
+Pedro de Azevedo, 731, PTB, PR, S
+Paulo da Cunha, 15, PXB, SP, P
+Emília Santos, 15, PCT, MG, G
+Alberto Vieira, 99, PNO, RJ, P
+Clarice Braga, 25, PJS, BA, P
+Renato Vilela, 25, PJS, RS, G
+Fernanda Telles, 40, PSB, PE, G
+Ricardo Gomes, 12, PDT, AM, G
+Joaquim Freitas, 333, PV, ES, S
+Lúcia Duarte, 111, PP, MS, S
+Marcos Rocha, 500, PSOL, RN, S
+Tatiana Neves, 1234, MDB, PA, F
+Gustavo Mendes, 4567, PSDB, SC, F
+Alice Ferreira, 9090, PROS, RO, F
+Breno Vasconcelos, 10, PRB, CE, P
+Helena Matos, 55, PSD, GO, G
+Sérgio Buarque, 777, PCO, AP, S
+Valéria Pires, 8888, NOVO, DF, F
